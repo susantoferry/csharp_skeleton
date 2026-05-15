@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../buildMultiTargeting/AirTaskerClone_API.props" />
+</Project>

@@ -1,0 +1,6 @@
+@AirTaskerClone_API_HostAddress = http://localhost:5050
+
+GET {{AirTaskerClone_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
